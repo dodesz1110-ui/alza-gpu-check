@@ -2,12 +2,12 @@
   "products": [],
   "seen": [],
   "initialized": true,
-  "last_check": "2026-12-04T07:16:10.225413+00:00",
+  "last_check": "2026-12-04T16:02:52.698423+00:00",
   "error": null,
   "diagnostics": [
     {
       "source": "direct",
-      "length": 62659,
+      "length": 62654,
       "title": "Just a moment..."
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "source": "google_translate",
-      "length": 71699,
+      "length": 71443,
       "items": 0
     }
   ]
