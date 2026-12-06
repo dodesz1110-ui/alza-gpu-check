@@ -2,12 +2,12 @@
   "products": [],
   "seen": [],
   "initialized": true,
-  "last_check": "2026-12-05T13:27:46.506852+00:00",
+  "last_check": "2026-12-06T02:31:33.647856+00:00",
   "error": null,
   "diagnostics": [
     {
       "source": "direct",
-      "length": 62621,
+      "length": 62645,
       "title": "Just a moment..."
     },
     {
@@ -20,13 +20,13 @@
     {
       "source": "google",
       "query": "site:alza.hu \"RTX 5080\" (\"Felbontott\" OR \"Bontott\" OR \"Használt\" OR \"Újszerű\")",
-      "length": 7179,
+      "length": 7180,
       "items": 0,
       "alza_links": 0
     },
     {
       "source": "google_translate",
-      "length": 71420,
+      "length": 71445,
       "items": 0
     }
   ]
