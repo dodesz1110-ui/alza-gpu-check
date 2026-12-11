@@ -2,31 +2,31 @@
   "products": [],
   "seen": [],
   "initialized": true,
-  "last_check": "2026-12-10T07:48:22.712270+00:00",
+  "last_check": "2026-12-11T00:45:29.843835+00:00",
   "error": null,
   "diagnostics": [
     {
       "source": "direct",
-      "length": 62622,
+      "length": 62634,
       "title": "Just a moment..."
     },
     {
       "source": "google",
       "query": "site:alza.hu \"RTX 5070 Ti\" (\"Felbontott\" OR \"Bontott\" OR \"Használt\" OR \"Újszerű\")",
-      "length": 7187,
+      "length": 7190,
       "items": 0,
       "alza_links": 0
     },
     {
       "source": "google",
       "query": "site:alza.hu \"RTX 5080\" (\"Felbontott\" OR \"Bontott\" OR \"Használt\" OR \"Újszerű\")",
-      "length": 7176,
+      "length": 7181,
       "items": 0,
       "alza_links": 0
     },
     {
       "source": "google_translate",
-      "length": 71431,
+      "length": 71430,
       "items": 0
     }
   ]
